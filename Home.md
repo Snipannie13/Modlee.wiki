@@ -34,3 +34,5 @@
 ![](https://raw.githubusercontent.com/Snipannie13/Modlee/main/8.JPG)
 
 ## 9-Y ya tendremos el moodle instalado correctamente
+
+![](https://raw.githubusercontent.com/Snipannie13/Modlee/main/9.JPG)
