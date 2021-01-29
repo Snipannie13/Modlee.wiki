@@ -7,3 +7,6 @@ Bienvenido a la instalación de moodle en local!.
 2-
 
 ![](https://github.com/Snipannie13/Modlee/blob/main/2.JPG?raw=true)
+
+3-
+
